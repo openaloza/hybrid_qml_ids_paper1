@@ -1,0 +1,19 @@
+{
+  "upload_type": "software",
+  "title": "hybrid_qml_ids",
+  "creators": [
+    {
+      "name": "Peñaloza, Oscar Javier",
+      "orcid": "0009-0000-5482-9891"
+    }
+  ],
+  "description": "Reproducible dataset auditing and temporal baseline evaluation for CIC-IDS-2017. Software is licensed under MIT; the manuscript, documentation, and figures in paper/ and docs/ are licensed under CC BY 4.0.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "intrusion detection",
+    "CIC-IDS-2017",
+    "dataset audit",
+    "reproducibility"
+  ]
+}
