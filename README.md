@@ -18,6 +18,7 @@ GitHub's per-file limit for regular repository uploads. Download it beside
 Citation metadata is in [`CITATION.cff`](CITATION.cff); Zenodo metadata is in
 [`.zenodo.json`](.zenodo.json). Software is MIT-licensed. The manuscript,
 documentation, and figures are CC BY 4.0; see the included license notices.
+The Zenodo record-level license is CC BY 4.0; source code remains MIT-licensed.
 
 The curated code package passes 39 tests. The Phase 3 test module is excluded
 because its experiment script is outside this deposit's scope.

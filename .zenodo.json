@@ -9,7 +9,7 @@
   ],
   "description": "Reproducible dataset auditing and temporal baseline evaluation for CIC-IDS-2017. Software is licensed under MIT; the manuscript, documentation, and figures in paper/ and docs/ are licensed under CC BY 4.0.",
   "version": "0.1.0",
-  "license": "MIT",
+  "license": "cc-by-4.0",
   "keywords": [
     "intrusion detection",
     "CIC-IDS-2017",
