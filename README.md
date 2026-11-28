@@ -9,7 +9,6 @@ experiment outputs, manuscript sources, and compiled PDF.
 ## Downloads
 
 - [Code and environment ZIP](hybrid_qml_ids_paper1_code.zip)
-- [Results and manuscript ZIP](https://github.com/openaloza/hybrid_qml_ids_paper1/releases/download/v0.1.0/hybrid_qml_ids_paper1_outputs.zip)
 - [SHA-256 checksums](checksums.sha256)
 
 The results ZIP is distributed as a GitHub Release asset because it exceeds
