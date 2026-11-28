@@ -1,3 +1,6 @@
+[![DOI](https://zenodo.org/badge/github/1475099973.svg)](https://doi.org/10.5281/zenodo.24616416)
+
+
 # hybrid_qml_ids_paper1
 
 Reproducibility deposit for Paper 1, including the curated software package,
